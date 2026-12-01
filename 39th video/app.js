@@ -27,6 +27,17 @@
 //     }
 // })
 
-let arr =[1,3,4,6,2,5,8,7,9];
-let arr2=[...arr];
+// let arr =[1,3,4,6,2,5,8,7,9];
+// let arr2=[...arr];
 
+
+let obj={
+    name:"anurag",
+    subject:"Aiml",
+    age:13,
+    location:"indore",
+    work:"software engineering"
+}
+for(let val in obj){
+    console.log(val, obj[val])
+}
