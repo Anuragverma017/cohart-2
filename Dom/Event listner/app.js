@@ -1,9 +1,8 @@
 let p= document.querySelector("p")
-// p.addEventListener("click",function()
-// {
-//     p.style.color="red";
-// })
-p.addEventListener("dbclick",function()
+function dbclick()
 {
-    p.style.text="This is a change text on the double click";
-})
+    p.style.color="yellow";
+    console.log("double click is working ")
+}
+p.addEventListener("dblclick",dbclick)
+// s
