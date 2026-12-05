@@ -5,4 +5,5 @@ function dbclick()
     console.log("double click is working ")
 }
 p.addEventListener("dblclick",dbclick)
+console.log(DataView)
 // s
