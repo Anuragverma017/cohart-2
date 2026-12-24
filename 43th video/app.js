@@ -1,3 +1,11 @@
-let random= Math.floor(Math.random()*10)
+let btn=document.querySelector('#but')
+let box=document.querySelector('#box')
 
-console.log(random);
+btn.textContent="clickkk"
+
+btn.addEventListener('click',function(){
+let c1=Math.floor(Math.random()*256)
+let c2=Math.floor(Math.random()*256)
+let c3=Math.floor(Math.random()*256)
+box.style.backgroundColor=`rgb(${c1},${c2},${c3})`
+})
