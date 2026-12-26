@@ -1,22 +1,14 @@
-var main=document.querySelector('main')
+// var main=document.querySelector('main')
+let h1=document.querySelector('h1')
 var btn=document.querySelector('button')
-const arr=["anurag is good person","js is love ","React toh papa hai!!","work bro"]
-btn.addEventListener('click',function (){
-    var h1=document.createElement('h1')
-    let text=arr[Math.floor(Math.random()*arr.length)]
-    h1.textContent=text
-    let r1=Math.floor(Math.random()*360)
-    var x=Math.random()*100
-    var y=Math.random()*100
-    var scl=Math.random()*3
-    h1.style.top=x+'%'
-    h1.style.left=y+'%'
-    h1.style.rotate=r1+'deg'
-    h1.style.scale= scl
+btn.addEventListener('click',function(){
+h1.innerHTML="changing user..."
+setTimeout(() => {
+    h1.innerHTML="Hello i am SmarTy017"
     
-    
-
-    main.appendChild(h1)
-    // console.log(div)
-    
+},3000);
 })
+
+// setInterval(function(){
+//     console.log("setinterval hai ye ")
+// },2000)
