@@ -1,9 +1,18 @@
-var img=document.querySelector('img')
-var span=document.querySelector('span')
+class bottle {
+    constructor(){
+        this.name="bottle";
+        this.volume="50ml";
+        this.color="blue";
 
-img.addEventListener("mouseover",function(){
-    span.innerHTML="Chaleja bh**K hatt.😡😡"
-})
-img.addEventListener("mouseout",function(){
-    span.innerHTML="Haan, abb dur hi rehna!"
-})
+    }
+    drink(){
+        console.log("drink");
+    }
+    refill(){
+        console.log("refilled");
+    }
+
+}
+let bottle1= new bottle;
+bottle1.drink()
+bottle1.refill()
